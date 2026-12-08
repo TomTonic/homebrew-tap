@@ -8,25 +8,25 @@ cask "extract-sbom" do
         writable_paths: ["extract-sbom"]
   end
 
-  version "0.5.20"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      sha256 "65ba99157515fb2c7037c3fe4d7a8fc82cbe09ea82424f6df18b9b40f2d11d46"
+      sha256 "1a2e626777cdc95a5b0d399db57d9064189d1c31cbf3545ad3d3856debf23574"
       url "https://github.com/TomTonic/extract-sbom/releases/download/v#{version}/extract-sbom_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "be581f552febc95b72e859aff08a9f764e771f79a31837e17483c85d516b58a6"
+      sha256 "fb15262e4c2970fd2ee2871d99367b11d53b4d74ebb87288ddc653f736ef81a2"
       url "https://github.com/TomTonic/extract-sbom/releases/download/v#{version}/extract-sbom_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8e4d30b1f4d41089fdb385ff732308ac17d2a4755e50d840051f698199c54a25"
+      sha256 "345b633b15df1188664fbe5a993fe2d0692484c846a4b8671b7ea82fc596937e"
       url "https://github.com/TomTonic/extract-sbom/releases/download/v#{version}/extract-sbom_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "18c844e1951f678089d30e4c13ef788d7096d1ec9aa58d2d16d8f647e470c749"
+      sha256 "e2550bc23837a381eea63b3431dfa958fd74a4f448bf8ada76935295c1d98a10"
       url "https://github.com/TomTonic/extract-sbom/releases/download/v#{version}/extract-sbom_#{version}_linux_amd64.tar.gz"
     end
   end
