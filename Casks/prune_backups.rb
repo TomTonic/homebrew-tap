@@ -8,25 +8,25 @@ cask "prune_backups" do
         writable_paths: ["prune_backups"]
   end
 
-  version "0.10.5"
+  version "0.10.6"
 
   on_macos do
     on_arm do
-      sha256 "3dec9061ae61987a9f4adbdcf9c623bccfd4b1a97639729c214e98df809c74cf"
+      sha256 "de5a05c3fc310604b74be3f2d43df119bdee8f195df041ae360baf17854be54b"
       url "https://github.com/TomTonic/prune_backups/releases/download/v#{version}/prune_backups_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2aad8a3b9636bee03c9e91ff467f4105869fc7a9c4afc4d2cf88fde0eaf27d29"
+      sha256 "bfc80d59bfc283cf3413a96aa179bf4bd46f6d776bd50944c32c59df33914ae1"
       url "https://github.com/TomTonic/prune_backups/releases/download/v#{version}/prune_backups_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0925d2416a7988c5b9c6a666b93ae63ace40740a164c1341f54a96f25e44f087"
+      sha256 "e93fc6b2fb0cb79eb04845a3df5ecc6d2aca95c683dc564e54ca1dc8e3e1ec43"
       url "https://github.com/TomTonic/prune_backups/releases/download/v#{version}/prune_backups_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cea542aa6a359d102f05d3dffdaa84df1cc2d8bfe32967a8a1edb319a431fc8f"
+      sha256 "8051da401e6c87970d1ab61bd3e96316297c751f8a39799485473e361370ff81"
       url "https://github.com/TomTonic/prune_backups/releases/download/v#{version}/prune_backups_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -41,5 +41,5 @@ cask "prune_backups" do
 
   binary "prune_backups"
 
-  # No zap stanza required
+  zap :not_required
 end
